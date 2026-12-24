@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVAEliminator's icon: a glowing vector fortress in deep space, an octagon of walls with one channel winding
+       in from a mouth on its edge to a pulsing core, and a small arrowhead ship about to fly in, firing. Original
+       art. The source of AppIcon.ico, AppIcon.png and AppIcon.icns: run make-icons.sh after changing it.
+       AppIcon-small.svg is the same picture with fewer, heavier shapes, for 24 px and under. -->
+  <defs>
+    <radialGradient id="space" cx="0.5" cy="0.5" r="0.7">
+      <stop offset="0" stop-color="#14183a"/>
+      <stop offset="1" stop-color="#04040e"/>
+    </radialGradient>
+    <radialGradient id="core" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.4" stop-color="#ff5ad0"/>
+      <stop offset="1" stop-color="#ff5ad0" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="tile"><rect x="8" y="8" width="240" height="240" rx="52"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="256" height="256" fill="url(#space)"/>
+    <g fill="#c8d0ff"><circle cx="30" cy="40" r="2"/><circle cx="222" cy="48" r="2"/><circle cx="40" cy="214" r="2"/><circle cx="216" cy="222" r="2"/></g>
+    <g filter="url(#glow)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <!-- the outer wall, open at the mouth on the right -->
+      <path d="M200 112 V98 L162 60 H94 L56 98 V158 L94 196 H162 L200 158 V144" stroke="#3ae0ff" stroke-width="8"/>
+      <!-- the channel winding in: a ring wall, then an inner wall, each with a gap -->
+      <path d="M200 112 H170 V84 H86 V172 H170 V144 H200" stroke="#3ae0ff" stroke-width="6"/>
+      <path d="M144 112 V108 H108 V148 H144 V144" stroke="#7af08a" stroke-width="6"/>
+    </g>
+    <circle cx="128" cy="128" r="22" fill="url(#core)"/>
+    <!-- the ship coming in at the mouth, and its shot -->
+    <g filter="url(#glow)">
+      <path d="M240 128 L212 116 L218 128 L212 140 Z" fill="#ffe24a" stroke="#fff6b0" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M200 128 H184" stroke="#fff6b0" stroke-width="5" stroke-linecap="round"/>
+    </g>
+  </g>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#04040e" stroke-opacity="0.8" stroke-width="5"/>
+</svg>
